@@ -1,4 +1,4 @@
-id = "semantic-web"
+id = "semantic-web-lsp"
 name = "Semantic Web"
 description = "Turtle, TriG, SPARQL and JSON-LD support powered by the Semantic Web Language Server (SWLS): completion, diagnostics, formatting and more."
 version = "0.1.0"

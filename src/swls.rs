@@ -183,13 +183,13 @@ impl zed::Extension for SwlsExtension {
             return Ok(Some(options));
         }
 
-        // Default initialization options matching the VS Code extension defaults
+        // Default initialization options: every supported language enabled
         Ok(Some(json!({
             "log": "info",
             "turtle": true,
             "trig": true,
             "jsonld": true,
-            "sparql": false,
+            "sparql": true,
         })))
     }
 

@@ -49,7 +49,7 @@ Add to your Zed `settings.json` to customize initialization options:
         "turtle": true,
         "trig": true,
         "jsonld": true,
-        "sparql": false,
+        "sparql": true,
         "ontologies": [],
         "shapes": [],
         "completion": "none"
